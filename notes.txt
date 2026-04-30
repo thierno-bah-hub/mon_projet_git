@@ -1,1 +1,2 @@
 notes du projet
+comprendre git
