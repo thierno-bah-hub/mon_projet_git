@@ -1,3 +1,4 @@
 notes du projet
 comprendre git
 Nouvelle fonctionnalité
+Correction à revoir
